@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unitycod\\galgame_test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|D:\\unitycod\\galgame_test\\assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|d:\\unitycod\\galgame_test\\assets\\scripts\\splashcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\splashcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|D:\\unitycod\\galgame_test\\assets\\scripts\\criditstomenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\criditstomenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|D:\\unitycod\\galgame_test\\assets\\scripts\\scene01\\scene01event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scene01\\scene01event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|D:\\unitycod\\galgame_test\\assets\\scripts\\scene02\\scene02event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scene02\\scene02event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|D:\\unitycod\\galgame_test\\assets\\scripts\\textcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C10A655-794E-5FBE-6464-71D7AEFB0559}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\textcreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SplashControl.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\SplashControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SplashControl.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\SplashControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SplashControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T11:49:32.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CriditsToMenu.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\CriditsToMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CriditsToMenu.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\CriditsToMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CriditsToMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:10:50.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MainMenu.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MainMenu.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwEIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T02:15:33.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Scene02Event.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\Scene02\\Scene02Event.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene02\\Scene02Event.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\Scene02\\Scene02Event.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene02\\Scene02Event.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T02:02:30.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Scene01Event.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\Scene01\\Scene01Event.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Scene01\\Scene01Event.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\Scene01\\Scene01Event.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Scene01\\Scene01Event.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T01:16:35.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TextCreator.cs",
+              "DocumentMoniker": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\TextCreator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TextCreator.cs",
+              "ToolTip": "D:\\unitycod\\galgame_test\\Assets\\Scripts\\TextCreator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TextCreator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:51:09.737Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 87,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
